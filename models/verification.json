@@ -1,0 +1,20 @@
+{
+  "B0": {
+    "windows_checked": {
+      "validation": 48,
+      "test": 48,
+      "simulation": 200
+    },
+    "max_absolute_score_difference": 0.0,
+    "exported_sha256": "e116a52ae2ea02436f4ab06eb6d98f404e1cb1d90dee6f597a3441a8eac01857"
+  },
+  "SVM_text": {
+    "windows_checked": {
+      "validation": 48,
+      "test": 48,
+      "simulation": 200
+    },
+    "max_absolute_score_difference": 0.0,
+    "exported_sha256": "6f27e3218846be0cb7c2aafeb0e9454f5862c1d6a1b467a56bd5c6a67ac0eb3d"
+  }
+}

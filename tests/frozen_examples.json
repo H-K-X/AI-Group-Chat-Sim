@@ -1,0 +1,58 @@
+[
+  {
+    "model": "B0",
+    "history": [
+      {
+        "speaker_id": "member:member_a",
+        "text": "小舟，记录里那句“社区展览方案如何分工”现在正式请你回答。"
+      }
+    ],
+    "score": 24.08080791124175,
+    "should_reply": true,
+    "reason": "score_at_or_above_threshold"
+  },
+  {
+    "model": "B0",
+    "history": [
+      {
+        "speaker_id": "bot",
+        "text": "社区展览方案的现稿已分成准备、进行和收尾三个阶段。"
+      },
+      {
+        "speaker_id": "member:member_a",
+        "text": "刚才的说明我已保存，接下来由我说明变化。"
+      },
+      {
+        "speaker_id": "member:member_a",
+        "text": "关于社区展览方案的场地为什么要改，小北，你来解释一下；小舟只是被抄送的名字。"
+      }
+    ],
+    "score": 9.099866235398295,
+    "should_reply": false,
+    "reason": "score_below_threshold"
+  },
+  {
+    "model": "SVM_text",
+    "history": [
+      {
+        "speaker_id": "member:member_a",
+        "text": "小舟，记录里那句“社区展览方案如何分工”现在正式请你回答。"
+      }
+    ],
+    "score": 1.1396655998007972,
+    "should_reply": true,
+    "reason": "score_at_or_above_threshold"
+  },
+  {
+    "model": "SVM_text",
+    "history": [
+      {
+        "speaker_id": "member:member_a",
+        "text": "我把“小舟，社区展览方案如何分工”这句旧提问放进会议记录，原问答已经完结，这里只是引用。"
+      }
+    ],
+    "score": 0.3307625943841537,
+    "should_reply": false,
+    "reason": "score_below_threshold"
+  }
+]

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+/.env
+/experiment.toml
+/runs/
+/local_models/

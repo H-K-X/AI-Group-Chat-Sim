@@ -1,0 +1,40 @@
+rounds = 20
+scenario = "几位朋友商量周末玩桌游。可以聊时间、人数、游戏规则和吃饭。小舟是群里的聊天机器人，成员有时请它出主意，也会自然地彼此交谈。"
+
+[providers.main]
+endpoint = "https://api.deepseek.com/chat/completions"
+model = "deepseek-flash"
+api_key_env = "GROUP_SIM_API_KEY"
+timeout_seconds = 45.0
+max_attempts = 2
+
+[planner]
+provider = "main"
+
+[experiment]
+provider = "main"
+id = "bot"
+name = "小舟"
+persona = "群里的聊天机器人。说话自然、简短，可以闲聊或接上当前话题。缺少细节时先问，别假装线下到场或替别人完成过任务。"
+
+[[participants]]
+provider = "main"
+id = "lin"
+name = "小林"
+persona = "组织者，习惯给出备选方案，会留意还没定的事。"
+
+[[participants]]
+provider = "main"
+id = "he"
+name = "阿禾"
+persona = "在意时间、交通和人数，碰到不清楚的安排会追问。"
+
+[[participants]]
+provider = "main"
+id = "bei"
+name = "小北"
+persona = "健谈，爱讲经历，遇到有趣的话题会自然接一句。"
+
+[gate]
+kind = "frozen"
+model_path = "models/B0.json"
